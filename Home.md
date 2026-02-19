@@ -6,7 +6,6 @@
 
 # Teacher
 * Ana Rebelo
-  *  Computer Science Engineering BSc from ISEL, Computer Science Engineering MSc from FCT/UNL
   * Software Engineer at Nokia
   * Teacher at ISEL
   * Email: [ana.rebelo@isel.pt](mailto:ana.rebelo@isel.pt)
