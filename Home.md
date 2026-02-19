@@ -24,3 +24,11 @@
 
 # Evaluation
 * See [evaluation](https://github.com/isel-leic-ls/2526-2-common/wiki/Introduction#evaluation)
+
+# Development Tools
+* Java: JDK21 (Kotlin)
+* IDE: IntelliJ IDEA, by JetBrains
+* Git, with Github
+* Gradle
+* JDBC: PostGres
+* Docker/Render
