@@ -11,9 +11,9 @@
   * Email: [ana.rebelo@isel.pt](mailto:ana.rebelo@isel.pt)
 
 * Rodolfo Morgado
-  * Computer Science Engineering BSc from ISEL
   * Teacher at ISEL
   * Manager at RTP
+  * Email: [rodolfo.morgado@isel.pt](mailto:rodolfo.morgado@isel.pt)
 
 # Support
 * LEIC44D Github: [2526-2-LEIC44D](https://github.com/isel-leic-ls/2526-2-LEIC44D)
