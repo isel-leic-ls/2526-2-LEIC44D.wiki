@@ -18,7 +18,7 @@
 # Support
 * LEIC44D Github: [2526-2-LEIC44D](https://github.com/isel-leic-ls/2526-2-LEIC44D)
 * LS Github: [2526-2-common](https://github.com/isel-leic-ls/2526-2-common)
-* Moodle: page tbd at https://2526moodle.isel.pt/course/index.php?categoryid=455
+* Moodle: [2526-2-LEIC44D](https://2526moodle.isel.pt/course/view.php?id=10743)
 * Slack: tbd
 * Remote: tbd
 
@@ -28,7 +28,7 @@
 # Development Tools
 * Java: JDK21 (Kotlin)
 * IDE: IntelliJ IDEA, by JetBrains
-* Git, with Github
+* Git (Github)
 * Gradle
 * JDBC: PostGres
 * Docker/Render
