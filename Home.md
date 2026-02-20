@@ -6,8 +6,8 @@
 
 # Teacher
 * Ana Rebelo
-  * Software Engineer at Nokia
   * Teacher at ISEL
+  * Software Engineer at Nokia
   * Email: [ana.rebelo@isel.pt](mailto:ana.rebelo@isel.pt)
 
 * Rodolfo Morgado
