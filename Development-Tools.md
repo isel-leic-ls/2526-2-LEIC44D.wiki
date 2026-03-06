@@ -2,7 +2,7 @@ See [Work Environment](https://github.com/isel-leic-ls/2526-2-common/wiki/Work-E
 
 * Version Control System: [Git](https://git-scm.com/) ([Github](https://github.com)) 
   * _Test the Git installation, in the Command Line window, window with 'git -v'_
-  * [Git for Windows](https://gitextensions.github.io/)
+  * GUI for Windows: [Git Extensions](https://gitextensions.github.io/)
 * Java: [JDK21](https://www.oracle.com/java/technologies/downloads/#java21) (Kotlin)
   * _Test the Java installation, in the Command Line window, with 'java -version'_
   * Test library: [Junit](http://www.junit.org/)
