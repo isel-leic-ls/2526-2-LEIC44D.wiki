@@ -21,9 +21,12 @@
 * See [evaluation](https://github.com/isel-leic-ls/2526-2-common/wiki/Introduction#evaluation)
 
 # Development Tools
-* Java: JDK21 (Kotlin)
-* IDE: IntelliJ IDEA, by JetBrains
-* Git (Github)
-* Gradle
-* JDBC: PostGres
+* [Work Environment|https://github.com/isel-leic-ls/2526-2-common/wiki/Work-Environment]
+* Java: [JDK21|https://www.oracle.com/java/technologies/downloads/#java21] (Kotlin)
+* Test library: [Junit|http://www.junit.org/]
+* IDE: [IntelliJ IDEA, by JetBrains|http://www.jetbrains.com/idea/download/]
+* [Git|https://git-scm.com/] ([Github|https://github.com])
+* [Gradle|https://gradle.org/]
+* JDBC: [PostgreSQL|https://www.postgresql.org/download/]
+* PostgreSQL Admin: [PgAdmin|https://www.pgadmin.org/download/]
 * Docker/Render
