@@ -14,7 +14,7 @@
 * LEIC44D Github: [2526-2-LEIC44D](https://github.com/isel-leic-ls/2526-2-LEIC44D)
 * LS Github: [2526-2-common](https://github.com/isel-leic-ls/2526-2-common)
 * Moodle: [2526-2-LEIC44D](https://2526moodle.isel.pt/course/view.php?id=10743)
-* Slack: tbd
+* Slack: [isel-leic-ls-2526-2 workspace](https://github.com/isel-leic-ls/2526-2-common/wiki/E-Learning-Guidelines)
 * Remote: tbd
 
 # Evaluation
