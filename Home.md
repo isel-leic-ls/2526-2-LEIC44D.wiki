@@ -4,6 +4,7 @@
 * Room: [G.0.13 LS1](https://www.isel.pt/sites/default/files/PSH/202526sv/horarios/DEI_LEIC_2526_2S_260213.pdf)
 * LS Calendar: https://github.com/isel-leic-ls/2526-2-common/wiki/Calendar
 * Academic Calendar: https://www.isel.pt/informacoes-academicas/calendario-academico
+  * Easter Interruption: 2nd - 11th April 2026
 
 # Teacher
 * Ana Rebelo
