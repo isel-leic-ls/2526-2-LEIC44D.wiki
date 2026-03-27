@@ -113,7 +113,7 @@ Run Task copyTask
 
     ./gradlew copyTask 
 
-# Commands
+# Some Gradlew Commands with examples
 
 Build
 
@@ -131,3 +131,16 @@ Test
 Run Application
 
     java -cp "./build/libs/*" pt.isel.ls.AppKt
+
+# Gradle - Basic Commands
+
+| Command | Description |
+|---------|-------------|
+| gradle tasks | Lists all the available tasks in the project. A handy way to see what’s possible within your current setup|
+| gradle build | Assembles and compiles your project, including running tests|
+|gradle clean | Cleans the build directory (build/) by removing all files generated during the build process|
+|gradle assemble | Builds the output artifacts (like JARs or APKs) without running tests or creating additional side effects|
+|gradle test | Runs unit tests for the project|
+|gradle check | Runs all verification tasks, including tests, static analysis, etc |
+|gradle run|Executes the application, assuming there’s an application plugin applied and configured|
+|gradle help|Provides help about a specific task or command. Example: gradle help --task build|
