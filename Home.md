@@ -2,7 +2,8 @@
 * Class: LEIC44D
 * Schedule: Saturday 9h30-14h00
 * Room: [G.0.13 LS1](https://www.isel.pt/sites/default/files/PSH/202526sv/horarios/DEI_LEIC_2526_2S_260213.pdf)
-* Calendar: https://github.com/isel-leic-ls/2526-2-common/wiki/Calendar
+* LS Calendar: https://github.com/isel-leic-ls/2526-2-common/wiki/Calendar
+* Academic Calendar: https://www.isel.pt/informacoes-academicas/calendario-academico
 
 # Teacher
 * Ana Rebelo
