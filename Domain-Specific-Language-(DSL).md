@@ -1,4 +1,4 @@
-## What a DSL is
+## What DSL is
 A DSL is a language designed to express solutions in a particular problem space clearly, concisely, and safely.
 Think of it as a language that speaks the vocabulary of its domain.  
 A DSL is a language tailored to a specific job, making that job easier, safer, and more expressive than using a general‑purpose language.
