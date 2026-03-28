@@ -50,7 +50,7 @@ Here’s the simple function behind it:
       return ul;
     }
 
-## Adding li() to the DSL
+### Adding li() to the DSL
 ```
 const list = ul([
   li("Apples"),
@@ -59,7 +59,7 @@ const list = ul([
 ]);
 ```
 
-## Implementation with li()
+### Implementation with li()
 ```
 function li(text) {
   const el = document.createElement("li");
