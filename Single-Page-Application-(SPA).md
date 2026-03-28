@@ -1,6 +1,6 @@
 A Single Page Application (SPA) is a type of web application that loads a single HTML page once and then updates its content dynamically using JavaScript — without requiring full page reloads. This approach creates a smoother, faster, and more app‑like user experience.
 
-# What an SPA is
+## What SPA is
 A Single Page Application is a web app that:
 * Loads one initial HTML file from the server.
 * Uses JavaScript to update only the parts of the page that need to change.
@@ -10,27 +10,27 @@ A Single Page Application is a web app that:
 
 SPAs are applications that dynamically update content using JavaScript rather than reloading entire pages.
 
-#  How SPAs work
+##  How SPAs work
 * Browser requests the app → server returns a minimal HTML file.
 * JavaScript loads → builds or hydrates the UI.
 * User interacts → JavaScript updates the DOM dynamically.
 * Data requests → handled via AJAX/Fetch/GraphQL, not page loads.
 * Routing → managed on the client using hash (#about)
 
-# When SPAs are a good fit
+## When SPAs are a good fit
 * Apps with frequent user interactions
 * Real‑time or highly dynamic interfaces
 * Mobile‑friendly or app‑like experiences
 * Rich UIs (dashboards, social feeds, editors)
 * Situations where reducing server load matters
 
-# Single Page Application (SPA) Architecture Overview
-## Client (Browser)
-### 1. Initial Load
+## Single Page Application (SPA) Architecture Overview
+### Client (Browser)
+#### 1. Initial Load
 * Loads a single index.html
 * Includes JavaScript bundle (e.g., app.js)
 * CSS and assets load once
-### 2. Hash‑Based Routing
+#### 2. Hash‑Based Routing
 * URL uses #route format
 * Examples:
   * #home
@@ -38,35 +38,37 @@ SPAs are applications that dynamically update content using JavaScript rather th
   * #product/42
 * JavaScript listens to window.onhashchange
 * Router updates the DOM without reloading the page
-### 3. Dynamic Rendering
+#### 3. Dynamic Rendering
 * JavaScript manipulates the DOM based on the current hash
 * Templates or components render views
 * No full page reloads
 
-## Data Flow
-### Client → Server
+### Data Flow
+#### Client → Server
 * SPA sends AJAX/Fetch requests to REST endpoints  
 * Example:  
   * GET /api/products  
   * GET /api/products/42  
   * POST /api/login
 
-### Server → Client
+#### Server → Client
 * Server responds with JSON
 Example:
+```
 {
   "id": 42,
   "name": "Wireless Mouse",
   "price": 29.99
 }
+```
 
-### Client Updates UI
+#### Client Updates UI
 * JavaScript receives JSON
 * Updates the DOM or component state
 * Rerenders only what changed
 
-## Server (Backend)
-### REST API Endpoints
+### Server (Backend)
+#### REST API Endpoints
 * Stateless HTTP endpoints
 * CRUD operations
 * JSON responses only
@@ -74,13 +76,13 @@ Example:
   * GET /api/users
   * POST /api/orders
   * DELETE /api/cart/5
-## Responsibilities
+### Responsibilities
 * Authentication
 * Data validation
 * Database access
 * Business logic
 
-## Lifecycle Summary
+### Lifecycle Summary
 * User loads SPA → gets HTML + JS
 * User navigates → hash changes
 * Router updates view
@@ -88,8 +90,7 @@ Example:
 * UI updates dynamically
 * No page reloads required
 
-# Sequence Diagram
-
+## Sequence Diagram
 ```mermaid
 sequenceDiagram
     autonumber
