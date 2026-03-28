@@ -1,4 +1,4 @@
-## What the DOM Is
+## What DOM Is
 The DOM (Document Object Model) is a tree‑like representation of a web page that the browser creates from your HTML.  
 Think of it this way:
 * HTML is text.
